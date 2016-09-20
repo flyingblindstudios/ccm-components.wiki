@@ -1,1 +1,1 @@
-Welcome to the ccm-components wiki!
+API of ccm component Spreadsheet: [API](http://www2.inf.fh-bonn-rhein-sieg.de/~fwurth2s/final_doc/)
