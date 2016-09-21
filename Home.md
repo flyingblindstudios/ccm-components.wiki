@@ -1,3 +1,5 @@
+Live demo: [Spreadsheet] (http://www2.inf.fh-bonn-rhein-sieg.de/~fwurth2s/final/)
+
 Documentation overview: [Docs](http://www2.inf.fh-bonn-rhein-sieg.de/~fwurth2s/final/docs/)
 
 API of ccm component Spreadsheet: [API](http://www2.inf.fh-bonn-rhein-sieg.de/~fwurth2s/final_doc/)
